@@ -10,7 +10,7 @@ This project performs a full Exploratory Data Analysis (EDA) on a cleaned e-comm
 
 | Property | Value |
 |---|---|
-| File | `data/dataset.xlsx` |
+| File | `dataset.xlsx` |
 | Records | 1,200 rows |
 | Columns | 14 |
 | Domain | E-Commerce Orders |
@@ -43,18 +43,16 @@ This project performs a full Exploratory Data Analysis (EDA) on a cleaned e-comm
 ## Project Structure
 
 ```
-├── data/
-│   └── dataset.xlsx                  # Input dataset (cleaned from Project 1)
-├── output/
-│   ├── eda_summary_statistics.csv    # Descriptive stats table
-│   ├── monthly_revenue.csv           # Monthly revenue breakdown
-│   ├── product_analysis.csv          # Product-level revenue
-│   └── outliers_flagged.csv          # 8 outlier orders flagged
-├── docs/
-│   └── eda_report.pdf                # Full professional EDA report
-├── eda_analysis.py                   # Main EDA script
-├── requirements.txt
-└── README.md
+EDA-Project/
+│── README.md
+│── dataset.xlsx
+│── eda_analysis.py
+│── eda_report.pdf
+│── eda_summary_statistics.csv
+│── monthly_revenue.csv
+│── outliers_flagged.csv
+│── product_analysis.csv
+│── requirements.txt
 ```
 
 ## How to Run
